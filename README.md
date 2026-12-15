@@ -1,4 +1,4 @@
-# Hi, I'm Warren Paul Quiambao 👋
+# Hi, I'm Warren Paul Quiambao 
 
 **Junior Back-End / Full-Stack Developer** from Manila, Philippines
 
@@ -7,10 +7,10 @@
 
 ## About me
 
-- 💼 Junior Software Developer Trainee at **Sandman Software Systems Inc.**, supporting enterprise and local government web apps
-- 🔭 Currently building **Sabi**, a personal operating system with ASP.NET Core and SQL Server
-- 🎓 BS Computer Science, **Magna Cum Laude**, Pamantasan ng Lungsod ng Maynila (2026)
-- ⚙️ I enjoy building secure, maintainable, database-driven applications
+- Junior Software Developer Trainee at **Sandman Software Systems Inc.**, supporting enterprise and local government web apps
+- Currently building **Sabi**, a personal operating system with ASP.NET Core and SQL Server
+- BS Computer Science, **Magna Cum Laude**, Pamantasan ng Lungsod ng Maynila (2026)
+- I enjoy building secure, maintainable, database-driven applications
 
 ## Tech stack
 
@@ -29,7 +29,7 @@
 
 ## Featured projects
 
-### [Sabi: Personal Operating System](https://github.com/kartofelkyn/Sabi) 🚧
+### [Sabi: Personal Operating System](https://github.com/kartofelkyn/Sabi) 
 A modular personal management app, starting with finance tracking. It has RESTful APIs for accounts, categories and transactions.<br>
 `C#` `ASP.NET Core` `EF Core` `SQL Server` `Docker`
 
@@ -46,7 +46,7 @@ A full-stack module that tracks partial deliveries, matches goods receipts again
 
 ## Achievements and certifications
 
-- 🥈 **2nd Place, FlutterFlow HackFest: Impact Challenge 2024**, for an app for early ADHD and ASD detection using tests and eye-gaze tracking
-- 📜 [Foundational C# with Microsoft](https://www.freecodecamp.org/certification/yoppeh/foundational-c-sharp-with-microsoft) (2026)
-- 📜 [Cisco Networking Basics](https://drive.google.com/file/d/1W1qUFXBMofLNVHsp3ODWAaMgKeP0nTXp/view?usp=drive_link) (2025)
-- 📜 [Introduction to Packet Tracer](https://drive.google.com/file/d/1SvzcC__narEufVwciERem1l_bIi4xFYu/view?usp=drive_link) (2025)
+- **2nd Place, FlutterFlow HackFest: Impact Challenge 2024**, for an app for early ADHD and ASD detection using tests and eye-gaze tracking
+- [Foundational C# with Microsoft](https://www.freecodecamp.org/certification/yoppeh/foundational-c-sharp-with-microsoft) (2026)
+- [Cisco Networking Basics](https://drive.google.com/file/d/1W1qUFXBMofLNVHsp3ODWAaMgKeP0nTXp/view?usp=drive_link) (2025)
+- [Introduction to Packet Tracer](https://drive.google.com/file/d/1SvzcC__narEufVwciERem1l_bIi4xFYu/view?usp=drive_link) (2025)
